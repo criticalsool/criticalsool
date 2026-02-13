@@ -9,11 +9,12 @@
 ### 👷 Check out what I'm currently working on
 - Learning [Vim](https://www.vim.org/)
 - Learning [Rust](https://www.rust-lang.org/fr)
-- [dwm-custom](https://github.com/criticalsool/dwm-custom) | *My dwm desktop configuration*
+- [sway-custom](https://github.com/criticalsool/sway-custom) | *My sway desktop configuration*
 - [android-backup](https://github.com/criticalsool/android-backup) | *Backup utility that supports Android devices*
 
 ### 🌱 My latest projects
 - [gnu-linux](https://github.com/criticalsool/gnu-linux) | *My GNU/Linux configuration scripts*
+- [dwm-custom](https://github.com/criticalsool/dwm-custom) | *My dwm desktop configuration*
 - [Baikal Guide FR](https://github.com/criticalsool/Baikal-Guide-FR) | *French guide on Baikal installation, CalDAV/CardDAV server*
 - [Sons of The Forest Server](https://github.com/criticalsool/sons-of-the-forest-docker)
 - [Enshrouded Server](https://github.com/criticalsool/enshrouded-docker)
@@ -33,11 +34,12 @@
 ### 👷 Mes travaux en cours
 - Apprendre [Vim](https://www.vim.org/)
 - Apprendre [Rust](https://www.rust-lang.org/fr)
-- [dwm-custom](https://github.com/criticalsool/dwm-custom) | *Ma configuration de bureau dwm*
+- [sway-custom](https://github.com/criticalsool/sway-custom) | *Ma configuration de bureau sway*
 - [android-backup](https://github.com/criticalsool/android-backup) | *Outil de sauvegarde d'appareils Android*
 
 ### 🌱 Mes derniers projets
 - [gnu-linux](https://github.com/criticalsool/gnu-linux) | *Mes scripts de configuration GNU/Linux*
+- [dwm-custom](https://github.com/criticalsool/dwm-custom) | *Ma configuration de bureau dwm*
 - [Baikal Guide FR](https://github.com/criticalsool/Baikal-Guide-FR) | G*uide d'installation en Français de Baikal, serveur CalDAV/CardDAV*
 - [Sons of The Forest Server](https://github.com/criticalsool/sons-of-the-forest-docker)
 - [Enshrouded Server](https://github.com/criticalsool/enshrouded-docker)
