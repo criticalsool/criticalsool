@@ -13,6 +13,7 @@
 - [android-backup](https://github.com/criticalsool/android-backup) | *Backup utility that supports Android devices*
 
 ### 🌱 My latest projects
+- [DeathSync](https://github.com/criticalsool/DeathSync) | *Plugin Minecraft PaperMC, death synchonisation des mort*
 - [gnu-linux](https://github.com/criticalsool/gnu-linux) | *My GNU/Linux configuration scripts*
 - [dwm-custom](https://github.com/criticalsool/dwm-custom) | *My dwm desktop configuration*
 - [Baikal Guide FR](https://github.com/criticalsool/Baikal-Guide-FR) | *French guide on Baikal installation, CalDAV/CardDAV server*
@@ -38,6 +39,7 @@
 - [android-backup](https://github.com/criticalsool/android-backup) | *Outil de sauvegarde d'appareils Android*
 
 ### 🌱 Mes derniers projets
+- [DeathSync](https://github.com/criticalsool/DeathSync) | *Plugin Minecraft PaperMC, synchronisation des morts*
 - [gnu-linux](https://github.com/criticalsool/gnu-linux) | *Mes scripts de configuration GNU/Linux*
 - [dwm-custom](https://github.com/criticalsool/dwm-custom) | *Ma configuration de bureau dwm*
 - [Baikal Guide FR](https://github.com/criticalsool/Baikal-Guide-FR) | G*uide d'installation en Français de Baikal, serveur CalDAV/CardDAV*
