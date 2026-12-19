@@ -9,16 +9,13 @@
 ### 👷 Check out what I'm currently working on
 - Learning [Vim](https://www.vim.org/)
 - Learning [Rust](https://www.rust-lang.org/fr)
-- [sway-custom](https://github.com/criticalsool/sway-custom) | *My sway desktop configuration*
-- [android-backup](https://github.com/criticalsool/android-backup) | *Backup utility that supports Android devices*
 
 ### 🌱 My latest projects
-- [DeathSync](https://github.com/criticalsool/DeathSync) | *Plugin Minecraft PaperMC, death synchonisation des mort*
+- [DeathSync](https://github.com/criticalsool/DeathSync) | *Plugin Minecraft PaperMC, deaths synchonisation*
 - [gnu-linux](https://github.com/criticalsool/gnu-linux) | *My GNU/Linux configuration scripts*
+- [sway-custom](https://github.com/criticalsool/sway-custom) | *My sway desktop configuration*
 - [dwm-custom](https://github.com/criticalsool/dwm-custom) | *My dwm desktop configuration*
 - [Baikal Guide FR](https://github.com/criticalsool/Baikal-Guide-FR) | *French guide on Baikal installation, CalDAV/CardDAV server*
-- [Sons of The Forest Server](https://github.com/criticalsool/sons-of-the-forest-docker)
-- [Enshrouded Server](https://github.com/criticalsool/enshrouded-docker)
 - [log](https://github.com/criticalsool/log) | *Logging setup for Python programs*
 
 ### Contact me
@@ -35,16 +32,13 @@
 ### 👷 Mes travaux en cours
 - Apprendre [Vim](https://www.vim.org/)
 - Apprendre [Rust](https://www.rust-lang.org/fr)
-- [sway-custom](https://github.com/criticalsool/sway-custom) | *Ma configuration de bureau sway*
-- [android-backup](https://github.com/criticalsool/android-backup) | *Outil de sauvegarde d'appareils Android*
 
 ### 🌱 Mes derniers projets
 - [DeathSync](https://github.com/criticalsool/DeathSync) | *Plugin Minecraft PaperMC, synchronisation des morts*
 - [gnu-linux](https://github.com/criticalsool/gnu-linux) | *Mes scripts de configuration GNU/Linux*
+- [sway-custom](https://github.com/criticalsool/sway-custom) | *Ma configuration de bureau sway*
 - [dwm-custom](https://github.com/criticalsool/dwm-custom) | *Ma configuration de bureau dwm*
 - [Baikal Guide FR](https://github.com/criticalsool/Baikal-Guide-FR) | G*uide d'installation en Français de Baikal, serveur CalDAV/CardDAV*
-- [Sons of The Forest Server](https://github.com/criticalsool/sons-of-the-forest-docker)
-- [Enshrouded Server](https://github.com/criticalsool/enshrouded-docker)
 - [log](https://github.com/criticalsool/log) | *Configuration de logging pour les programmes Python*
 
 ### Me contacter
